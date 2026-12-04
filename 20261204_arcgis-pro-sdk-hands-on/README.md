@@ -10,7 +10,7 @@
 * [ArcGIS Pro SDK for .NET GitHub Wiki ページ](https://github.com/EsriJapan/arcgis-pro-sdk/wiki)
 
 ## データと資料
-* [ハンズオンデータ](https://github.com/EsriJapan/workshops/raw/master/20261204_arcgis-pro-sdk-hands-on/hands-on/%E6%BC%94%E7%BF%92%E3%83%87%E3%83%BC%E3%82%BF/Samples.zip)
+* [ハンズオンデータ](https://github.com/EsriJapan/workshops/raw/refs/heads/master/20261204_arcgis-pro-sdk-hands-on/hands-on/%E6%BC%94%E7%BF%92%E3%83%87%E3%83%BC%E3%82%BF/Sample.zip)
 * [ハンズオン資料]()
 
 ## ハンズオン演習
